@@ -1,85 +1,134 @@
-# Zaw Min Htet
+# Hi, I'm Zaw Min Htet 👋
 
-### Final-Year Computer Science Student | Aspiring Software Developer
+### Aspiring Backend Developer | AI Engineer | Final-Year Computer Science Student
 
-I'm a final-year Computer Science student with an interest in software engineering, Android development, backend development, and AI-powered applications.
+I'm a final-year Computer Science student passionate about building practical software solutions, backend systems, and AI-powered applications.
 
-I enjoy turning ideas into practical applications, exploring new technologies, and continuously improving my problem-solving and programming skills.
+I enjoy solving real-world problems through programming, developing applications, integrating APIs, and continuously learning modern software engineering technologies.
 
-I'm currently building projects to strengthen my software development experience and prepare for professional opportunities.
+My current focus is on **Python Backend Development, AI Engineering, and building production-oriented applications.**
 
 ---
 
-## Technical Skills
+## 🚀 Technical Skills
 
 **Programming Languages**
+
+- Python
 - Java
 - Kotlin
 - PHP
-- Python
 
-**Frameworks & Development**
+**Backend & Frameworks**
+
 - Laravel
+- REST API Development & Integration
 - Android Development
-- REST API Integration
+- Currently Exploring: FastAPI
 
 **Databases & Backend Services**
+
 - MySQL
 - Firebase
 - Supabase
+- Currently Learning: PostgreSQL
 
 **AI & Automation**
+
+- AI API Integration
 - AI-powered Application Development
 - n8n Workflow Automation
-- AI API Integration
+- Currently Exploring: Machine Learning and Generative AI
 
-**Development Tools**
+**Tools & Technologies**
+
 - Git & GitHub
 - Android Studio
 - Visual Studio Code
+- Postman
 
 ---
 
-## Featured Projects
+## 💻 Featured Projects
 
 ### 1. TeachingAssistAI
-**Technologies:** Kotlin, Android, Supabase, n8n, AI Integration
 
-An AI-powered educational application designed to support students and teachers through intelligent learning assistance, quiz generation, teaching material generation, and AI-powered conversations.
+**Tech Stack:** Kotlin, Android, Supabase, n8n, AI APIs
+
+An AI-powered educational application designed to improve teaching and learning experiences.
+
+**Key Features:**
+- AI-powered quiz generation
+- Teaching material generation
+- AI Teacher chat assistant
+- User authentication and profile management
+- Educational file sharing
 
 ### 2. Smart Lost & Found System
-**Technologies:** PHP, Laravel, MySQL, AI Integration
 
-A web-based system designed to manage lost and found items. It includes item management and an AI-assisted matching process to help identify potential matches between lost and found reports.
+**Tech Stack:** PHP, Laravel, MySQL
+
+A web-based lost and found management system that helps users report, manage, and identify lost or found items.
+
+**Key Features:**
+- Lost and found item management
+- Item matching using an AI-assisted matching process
+- Match confidence and reason analysis
+- Database-driven information management
 
 ### 3. Thai3D
-**Technologies:** Kotlin, Android, Firebase
 
-An Android application project focused on presenting Thailand lottery-related historical data and number information.
+**Tech Stack:** Kotlin, Android, Firebase
+
+An Android application focused on presenting Thailand lottery-related historical data and number information.
+
+**Key Features:**
+- Historical results presentation
+- Firebase Realtime Database integration
+- Latest result information
 
 ---
 
-## Currently Learning
+## 📚 Currently Learning
 
-- Artificial Intelligence and Machine Learning
-- Python for AI Development
+- Python Backend Development
+- FastAPI and REST API Architecture
+- PostgreSQL and Database Design
 - Data Structures and Algorithms
+- Machine Learning and AI Engineering
+- Docker and Deployment
 - Software Engineering Best Practices
-- Git and Collaborative Development
 
 ---
 
-## Career Objective
+## 🎯 Career Goals
 
-I'm seeking a Software Developer Internship where I can apply my programming knowledge, gain practical industry experience, collaborate with experienced developers, and contribute to meaningful software projects.
+I'm working toward becoming a **Backend Developer and AI Engineer**, with a focus on building reliable backend systems and integrating AI into practical applications.
+
+I'm interested in:
+- Software Developer Internships
+- Junior Backend Developer Opportunities
+- AI Application Development
+- International Remote Opportunities
 
 ---
 
-## Contact
+## 📜 Certifications
 
-- **Email:** zawminhtet1801@gmail.com
-- **GitHub:** https://github.com/zawminhtet1801-cmd
+- Python Basic Certificate — [Add Issuing Organization]
+  
+*More certifications and learning achievements will be added as I progress.*
 
 ---
+
+## 📫 Connect With Me
+
+- **Email:** [zawminhtet1801@gmail.com](mailto:zawminhtet1801@gmail.com)
+- **GitHub:** [zawminhtet1801-cmd](https://github.com/zawminhtet1801-cmd)
+- **LinkedIn:** [Add your LinkedIn URL]
+
+---
+
+### 💡 Personal Motto
 
 *Always learning. Always building. Always improving.*
